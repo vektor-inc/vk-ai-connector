@@ -26,6 +26,7 @@ require_once $vk_ai_connector_tests_dir . '/includes/functions.php';
  */
 function vk_ai_connector_manually_load_plugin() {
 	require dirname( __DIR__ ) . '/vk-ai-connector.php';
+	require __DIR__ . '/fixtures/plugins/vk-ai-connector-core-check-a/vk-ai-connector-core-check-a.php';
 }
 tests_add_filter( 'muplugins_loaded', 'vk_ai_connector_manually_load_plugin' );
 

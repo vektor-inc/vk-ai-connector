@@ -4,6 +4,7 @@
 
 	<file>.</file>
 	<exclude-pattern type="relative">^vendor/*</exclude-pattern>
+	<exclude-pattern type="relative">^tests/fixtures/plugins/*/vendor/*</exclude-pattern>
 	<exclude-pattern type="relative">^node_modules/*</exclude-pattern>
 	<exclude-pattern type="relative">^dist/*</exclude-pattern>
 	<exclude-pattern type="relative">^\.claude/*</exclude-pattern>

@@ -1,0 +1,9 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Connect AI tools such as Claude and Codex to your WordPress site so they can edit posts and media."
+msgstr "Claude や Codex などの AI ツールから、WordPress サイトの投稿やメディアを編集できるようにします。"

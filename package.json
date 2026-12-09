@@ -6,9 +6,9 @@
 	"license": "GPL-2.0-or-later",
 	"scripts": {
 		"wp-env": "wp-env",
-		"start": "composer install && wp-env start",
+		"start": "composer install && composer install -d tests/fixtures/plugins/vk-ai-connector-core-check-a && wp-env start",
 		"stop": "wp-env stop",
-		"phpunit": "composer install && wp-env run tests-cli --env-cwd=\"wp-content/plugins/$(basename \"$PWD\")\" vendor/bin/phpunit -c phpunit.xml.dist",
+		"phpunit": "composer install && composer install -d tests/fixtures/plugins/vk-ai-connector-core-check-a && wp-env run tests-cli --env-cwd=\"wp-content/plugins/$(basename \"$PWD\")\" vendor/bin/phpunit -c phpunit.xml.dist",
 		"lint": "composer install && composer lint",
 		"format": "composer install && composer format"
 	},
