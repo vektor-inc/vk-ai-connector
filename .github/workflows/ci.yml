@@ -27,7 +27,7 @@ jobs:
       - run: echo '{"port":9602,"testsPort":9603}' > .wp-env.override.json
       - run: npx wp-env start
       - run: npx wp-env run cli wp plugin is-active vk-ai-connector || npx wp-env run cli wp plugin activate vk-ai-connector
-      - run: npx wp-env run cli wp eval-file wp-content/plugins/vk-ai-connector/bin/check-admin.php
+      - run: npx wp-env run cli wp eval-file wp-content/plugins/vk-ai-connector/bin/check-admin.php --context=admin
       - run: npx wp-env run cli wp eval-file wp-content/plugins/vk-ai-connector/bin/check-debug-log.php
       - run: npm run phpunit
       - if: always()

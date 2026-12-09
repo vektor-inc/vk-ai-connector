@@ -26,4 +26,4 @@ JSON
 cat > "$tmp/.wp-env.override.json" <<JSON
 {"port":$port,"testsPort":$tests_port}
 JSON
-(cd "$tmp" && npx --prefix "$root" wp-env start && (npx --prefix "$root" wp-env run cli wp plugin is-active vk-ai-connector || npx --prefix "$root" wp-env run cli wp plugin activate vk-ai-connector) && npx --prefix "$root" wp-env run cli wp eval-file wp-content/plugins/vk-ai-connector/.smoke-check.php && npx --prefix "$root" wp-env run cli wp eval-file wp-content/plugins/vk-ai-connector/.smoke-debug-log.php)
+(cd "$tmp" && npx --prefix "$root" wp-env start && (npx --prefix "$root" wp-env run cli wp plugin is-active vk-ai-connector || npx --prefix "$root" wp-env run cli wp plugin activate vk-ai-connector) && npx --prefix "$root" wp-env run cli wp eval-file wp-content/plugins/vk-ai-connector/.smoke-check.php --context=admin && npx --prefix "$root" wp-env run cli wp eval-file wp-content/plugins/vk-ai-connector/.smoke-debug-log.php)
