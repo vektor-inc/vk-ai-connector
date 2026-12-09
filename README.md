@@ -7,9 +7,8 @@ AI ツールから WordPress サイトへ接続し、投稿やメディアを扱
 PHP 7.4 以上、Composer、Node.js、Docker が必要です。
 
 ```sh
-composer install
 npm install
-npm run wp-env -- start
+npm run start
 npm run phpunit
 composer lint
 ```
