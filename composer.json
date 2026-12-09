@@ -38,7 +38,7 @@
 	"repositories": [
 		{
 			"type": "vcs",
-			"url": "https://github.com/vektor-inc/vk-ai-connect"
+			"url": "https://github.com/vektor-inc/vk-ai-connector-core"
 		}
 	]
 }
