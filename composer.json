@@ -11,7 +11,7 @@
 	],
 	"require": {
 		"php": ">=7.4",
-		"vektor-inc/vk-ai-connector-core": "^0.1",
+		"vektor-inc/vk-ai-connector-core": "^0.2",
 		"automattic/jetpack-autoloader": "^6.0",
 		"yahnis-elsts/plugin-update-checker": "^5.0"
 	},
