@@ -10,8 +10,5 @@
   "config": {
     "platform": { "php": "7.4" },
     "allow-plugins": { "automattic/jetpack-autoloader": true }
-  },
-  "repositories": [
-    { "type": "vcs", "url": "https://github.com/vektor-inc/vk-ai-connector-core" }
-  ]
+  }
 }
