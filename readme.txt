@@ -13,3 +13,6 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 AI ツールから WordPress サイトへ接続し、投稿やメディアを扱うためのプラグインです。
 
 == Changelog ==
+
+= 0.3.0 =
+* [ 機能追加 ] プラグイン一覧に設定画面へのリンクを追加（設定を管理できるユーザーのみ表示）

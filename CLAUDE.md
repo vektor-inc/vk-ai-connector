@@ -4,4 +4,4 @@
 
 開発コマンドは README.md を参照してください。WordPress Coding Standards に従い、テストは wp-env の `tests-cli` で実行します。ポートは `.wp-env.override.json` に設定します。
 
-実験段階のため、changelog（readme.txt / CHANGELOG.md）は書きません。
+changelog は readme.txt の `== Changelog ==` に書きます。書き方は vk-agents の changelog ルールに従います。
