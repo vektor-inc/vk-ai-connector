@@ -1,0 +1,17 @@
+{
+  "name": "vektor-inc/vk-ai-connector-core-check-a",
+  "description": "Fixture plugin bundling the AI Connector Core independently.",
+  "type": "wordpress-plugin",
+  "require": {
+    "php": ">=7.4",
+    "vektor-inc/vk-ai-connector-core": "^0.1",
+    "automattic/jetpack-autoloader": "^6.0"
+  },
+  "config": {
+    "platform": { "php": "7.4" },
+    "allow-plugins": { "automattic/jetpack-autoloader": true }
+  },
+  "repositories": [
+    { "type": "vcs", "url": "https://github.com/vektor-inc/vk-ai-connect" }
+  ]
+}
