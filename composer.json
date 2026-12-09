@@ -1,0 +1,44 @@
+{
+	"name": "vektor-inc/vk-ai-connector",
+	"description": "WordPress plugin connecting AI tools to a site.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "Vektor,Inc.",
+			"email": "info@vektor-inc.co.jp"
+		}
+	],
+	"require": {
+		"php": ">=7.4",
+		"vektor-inc/vk-ai-connector-core": "^0.1",
+		"automattic/jetpack-autoloader": "^6.0"
+	},
+	"require-dev": {
+		"phpunit/phpunit": "^9.6",
+		"yoast/phpunit-polyfills": "^4.0",
+		"squizlabs/php_codesniffer": "^3.10",
+		"wp-coding-standards/wpcs": "^3.1",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0"
+	},
+	"scripts": {
+		"format": "phpcbf --standard=./phpcs.xml.dist",
+		"lint": "phpcs --standard=./phpcs.xml.dist"
+	},
+	"config": {
+		"platform": {
+			"php": "7.4"
+		},
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true,
+			"automattic/jetpack-autoloader": true
+		}
+	},
+	"repositories": [
+		{
+			"type": "vcs",
+			"url": "https://github.com/vektor-inc/vk-ai-connect"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+vendor/
+node_modules/
+dist/
+.claude/
+*.override.json
+.phpunit.result.cache
+.DS_Store
