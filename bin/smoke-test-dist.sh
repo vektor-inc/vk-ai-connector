@@ -19,10 +19,11 @@ for dependency in phpunit squizlabs wp-coding-standards yoast; do
   test ! -e "$plugin/vendor/$dependency" || { echo "開発依存が混入: $dependency" >&2; exit 1; }
 done
 cp "$root/bin/check-admin.php" "$plugin/.smoke-check.php"
+cp "$root/bin/check-debug-log.php" "$plugin/.smoke-debug-log.php"
 cat > "$tmp/.wp-env.json" <<JSON
-{"core":null,"plugins":["$plugin"],"config":{"WP_DEBUG":true,"WP_DEBUG_DISPLAY":true}}
+{"core":null,"plugins":["$plugin"],"config":{"WP_DEBUG":true,"WP_DEBUG_LOG":true,"WP_DEBUG_DISPLAY":true}}
 JSON
 cat > "$tmp/.wp-env.override.json" <<JSON
 {"port":$port,"testsPort":$tests_port}
 JSON
-(cd "$tmp" && npx --prefix "$root" wp-env start && (npx --prefix "$root" wp-env run cli wp plugin is-active vk-ai-connector || npx --prefix "$root" wp-env run cli wp plugin activate vk-ai-connector) && npx --prefix "$root" wp-env run cli wp eval-file wp-content/plugins/vk-ai-connector/.smoke-check.php)
+(cd "$tmp" && npx --prefix "$root" wp-env start && (npx --prefix "$root" wp-env run cli wp plugin is-active vk-ai-connector || npx --prefix "$root" wp-env run cli wp plugin activate vk-ai-connector) && npx --prefix "$root" wp-env run cli wp eval-file wp-content/plugins/vk-ai-connector/.smoke-check.php && npx --prefix "$root" wp-env run cli wp eval-file wp-content/plugins/vk-ai-connector/.smoke-debug-log.php)

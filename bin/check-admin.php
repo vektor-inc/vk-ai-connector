@@ -8,10 +8,14 @@
 error_reporting( E_ALL );
 set_error_handler(
 	static function ( $severity, $message ) {
+		if ( ! ( error_reporting() & $severity ) ) {
+			return false;
+		}
 		throw new ErrorException( $message, 0, $severity );
 	}
 );
 wp_set_current_user( 1 );
+do_action( 'admin_init' );
 do_action( 'admin_menu' );
 $slug = \VektorInc\AiConnectorCore\OAuth\OauthConnectionsPage::vk_ai_connector_core_get_connections_page_slug();
 global $submenu;
