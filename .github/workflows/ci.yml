@@ -1,0 +1,46 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_call:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '7.4'
+          tools: composer:v2
+      - run: npm ci
+      - run: composer install --no-interaction --prefer-dist
+      - run: composer install --no-interaction --prefer-dist -d tests/fixtures/plugins/vk-ai-connector-core-check-a
+      - run: composer lint
+      - run: echo '{"port":9602,"testsPort":9603}' > .wp-env.override.json
+      - run: npx wp-env start
+      - run: npx wp-env run cli wp plugin is-active vk-ai-connector || npx wp-env run cli wp plugin activate vk-ai-connector
+      - run: npx wp-env run cli wp eval-file wp-content/plugins/vk-ai-connector/bin/check-admin.php
+      - run: npm run phpunit
+      - if: always()
+        run: npx wp-env stop
+  dist:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '7.4'
+          tools: composer:v2
+      - run: npm ci
+      - run: npm run dist
+      - run: ./bin/smoke-test-dist.sh dist/vk-ai-connector.zip 9604 9605

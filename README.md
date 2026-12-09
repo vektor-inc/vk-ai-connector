@@ -11,6 +11,8 @@ npm install
 npm run start
 npm run phpunit
 composer lint
+npm run dist
+./bin/smoke-test-dist.sh dist/vk-ai-connector.zip 9604 9605
 ```
 
 wp-env のポートを変更する場合は `.wp-env.override.json` を使ってください。開発用環境を停止するには `npm run wp-env -- stop` を実行します。

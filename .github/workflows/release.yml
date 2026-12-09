@@ -1,0 +1,32 @@
+name: Release
+on:
+  push:
+    tags:
+      - '[0-9]+.[0-9]+.[0-9]+'
+jobs:
+  verify:
+    uses: ./.github/workflows/ci.yml
+  release:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '7.4'
+          tools: composer:v2
+      - name: Check version
+        run: ./bin/check-release-version.sh "${GITHUB_REF_NAME}"
+      - run: npm ci
+      - run: npm run dist
+      - run: ./bin/smoke-test-dist.sh dist/vk-ai-connector.zip 9604 9605
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/vk-ai-connector.zip
+          generate_release_notes: true

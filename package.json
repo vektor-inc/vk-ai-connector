@@ -9,6 +9,7 @@
 		"start": "composer install && composer install -d tests/fixtures/plugins/vk-ai-connector-core-check-a && wp-env start",
 		"stop": "wp-env stop",
 		"phpunit": "composer install && composer install -d tests/fixtures/plugins/vk-ai-connector-core-check-a && wp-env run tests-cli --env-cwd=\"wp-content/plugins/$(basename \"$PWD\")\" vendor/bin/phpunit -c phpunit.xml.dist",
+		"dist": "rm -rf dist/vk-ai-connector dist/vk-ai-connector.zip && composer install --optimize-autoloader --prefer-dist --no-dev && bash bin/create-dist.sh; result=$?; composer install --no-interaction; exit $result",
 		"lint": "composer install && composer lint",
 		"format": "composer install && composer format"
 	},
