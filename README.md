@@ -15,4 +15,4 @@ composer lint
 
 wp-env のポートを変更する場合は `.wp-env.override.json` を使ってください。開発用環境を停止するには `npm run wp-env -- stop` を実行します。
 
-Core は Packagist 未登録のため、Composer は公開 VCS リポジトリ `vektor-inc/vk-ai-connector-core` から取得します。
+Core（`vektor-inc/vk-ai-connector-core`）は、Composer が Packagist から取得します。

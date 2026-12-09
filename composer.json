@@ -34,11 +34,5 @@
 			"dealerdirect/phpcodesniffer-composer-installer": true,
 			"automattic/jetpack-autoloader": true
 		}
-	},
-	"repositories": [
-		{
-			"type": "vcs",
-			"url": "https://github.com/vektor-inc/vk-ai-connector-core"
-		}
-	]
+	}
 }

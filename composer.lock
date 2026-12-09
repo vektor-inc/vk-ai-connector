@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "50ef6a6c248c2829c6eab70a120f72df",
+    "content-hash": "dff8990e4afc52375b15028c20c5c1dd",
     "packages": [
         {
             "name": "automattic/jetpack-autoloader",
@@ -103,14 +103,7 @@
                     "VektorInc\\AiConnectorCore\\": "src/"
                 }
             },
-            "scripts": {
-                "format": [
-                    "phpcbf --standard=./phpcs.xml.dist"
-                ],
-                "lint": [
-                    "phpcs --standard=./phpcs.xml.dist"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "GPL-2.0-or-later"
             ],
@@ -122,8 +115,8 @@
             ],
             "description": "Connect AI tools such as Claude and Codex to your WordPress site.",
             "support": {
-                "source": "https://github.com/vektor-inc/vk-ai-connector-core/tree/0.1.0",
-                "issues": "https://github.com/vektor-inc/vk-ai-connector-core/issues"
+                "issues": "https://github.com/vektor-inc/vk-ai-connector-core/issues",
+                "source": "https://github.com/vektor-inc/vk-ai-connector-core/tree/0.1.0"
             },
             "time": "2026-12-08T20:44:27+00:00"
         },
