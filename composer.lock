@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5afab79ad013ddec5dedd649a4ee771f",
+    "content-hash": "da0af404d1daaf92af4b0b29f514e7df",
     "packages": [
         {
             "name": "automattic/jetpack-autoloader",
@@ -71,16 +71,16 @@
         },
         {
             "name": "vektor-inc/vk-ai-connector-core",
-            "version": "0.2.0",
+            "version": "0.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vektor-inc/vk-ai-connector-core.git",
-                "reference": "53fb8b2b7d67cd2810a4b8868918e561c79659e8"
+                "reference": "f9f6e7d4010453024e405f664ba3bd9177e65822"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vektor-inc/vk-ai-connector-core/zipball/53fb8b2b7d67cd2810a4b8868918e561c79659e8",
-                "reference": "53fb8b2b7d67cd2810a4b8868918e561c79659e8",
+                "url": "https://api.github.com/repos/vektor-inc/vk-ai-connector-core/zipball/f9f6e7d4010453024e405f664ba3bd9177e65822",
+                "reference": "f9f6e7d4010453024e405f664ba3bd9177e65822",
                 "shasum": ""
             },
             "require": {
@@ -116,9 +116,9 @@
             "description": "Connect AI tools such as Claude and Codex to your WordPress site.",
             "support": {
                 "issues": "https://github.com/vektor-inc/vk-ai-connector-core/issues",
-                "source": "https://github.com/vektor-inc/vk-ai-connector-core/tree/0.2.0"
+                "source": "https://github.com/vektor-inc/vk-ai-connector-core/tree/0.3.0"
             },
-            "time": "2026-12-09T07:18:36+00:00"
+            "time": "2026-12-10T02:45:01+00:00"
         },
         {
             "name": "wordpress/mcp-adapter",
