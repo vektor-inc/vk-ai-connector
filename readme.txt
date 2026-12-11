@@ -14,6 +14,9 @@ AI ツールから WordPress サイトへ接続し、投稿やメディアを扱
 
 == Changelog ==
 
+* [ 機能追加 ] AI Connector Core を 0.3.0 から 0.4.0 に更新し、AI からカテゴリー・タグ・カスタムタクソノミーの項目を作成・編集・削除できるように対応
+* [ 仕様変更 ] 設定メニューの名前を「AI Connector」から「VK AI Connector」に変更
+
 = 0.4.0 =
 * [ 機能追加 ] AI Connector Core を 0.3.0 に更新し、ChatGPT のアプリからもつなげるように対応
 
