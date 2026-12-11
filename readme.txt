@@ -4,7 +4,7 @@ Tags: ai, connector
 Requires at least: 6.9
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 0.4.0
+Stable tag: 0.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,6 +14,7 @@ AI ツールから WordPress サイトへ接続し、投稿やメディアを扱
 
 == Changelog ==
 
+= 0.5.0 =
 * [ 機能追加 ] AI Connector Core を 0.3.0 から 0.4.0 に更新し、AI からカテゴリー・タグ・カスタムタクソノミーの項目を作成・編集・削除できるように対応
 * [ 仕様変更 ] 設定メニューの名前を「AI Connector」から「VK AI Connector」に変更
 
