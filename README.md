@@ -4,7 +4,7 @@ AI ツールから WordPress サイトへ接続し、投稿やメディアを扱
 
 ## 開発環境
 
-PHP 7.4 以上、Composer、Node.js、Docker が必要です。
+PHP 7.4 以上、Composer、Node.js 22.13 以上、Docker が必要です。
 
 ```sh
 npm install
