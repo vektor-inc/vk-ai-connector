@@ -1,5 +1,7 @@
 # VK AI Connector
 
+https://www.vektor-inc.co.jp/service/wordpress-plugins/vk-ai-connector/
+
 AI ツールから WordPress サイトへ接続し、投稿やメディアを扱うためのプラグインです。接続機能の本体は Composer で導入する VK AI Connector Core にあります。
 
 ## 開発環境
