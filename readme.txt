@@ -12,7 +12,23 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 AI ツールから WordPress サイトへ接続し、投稿やメディアを扱うためのプラグインです。
 
+== Credits ==
+
+This plugin bundles the following third-party libraries.
+
+* Jetpack Autoloader - https://github.com/Automattic/jetpack-autoloader - by Automattic - GPL-2.0-or-later
+* WordPress MCP Adapter - https://github.com/WordPress/mcp-adapter - by WordPress AI Team - GPL-2.0-or-later
+* PHP MCP Schema - https://github.com/WordPress/php-mcp-schema - by WordPress - GPL-2.0-or-later
+* MCP OAuth - https://github.com/wp-media/mcp-oauth - by WP Media - GPL-2.0-or-later (the bundled LICENSE file is the GNU GPL version 3)
+* Apply Filters Typed - https://github.com/wp-media/apply-filters-typed - by WP Media - GPL-3.0-or-later
+* Plugin Update Checker - https://github.com/YahnisElsts/plugin-update-checker - Copyright (c) 2023 Jānis Elsts - MIT License
+* Parsedown (bundled in Plugin Update Checker) - https://github.com/erusev/parsedown - Copyright (c) Emanuil Rusev - MIT License
+* WordPress Plugin Readme Parser (modified copy bundled in Plugin Update Checker) - https://github.com/markjaquith/WordPress-Plugin-Readme-Parser - by Mark Jaquith
+* Composer autoloader - https://github.com/composer/composer - Copyright (c) Nils Adermann, Jordi Boggiano - MIT License
+
 == Changelog ==
+
+* [ その他 ] 同梱しているサードパーティライブラリのクレジットを readme.txt に追記
 
 = 0.8.0 =
 * [ 機能追加 ] ダッシュボードの更新画面に、プラグインのアイコンを表示するように対応
