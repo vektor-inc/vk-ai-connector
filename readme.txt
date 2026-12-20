@@ -4,7 +4,7 @@ Tags: ai, connector
 Requires at least: 6.9
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 0.8.0
+Stable tag: 0.9.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -28,6 +28,9 @@ This plugin bundles the following third-party libraries.
 
 == Changelog ==
 
+= 0.9.0 =
+* [ 機能追加 ] AI Connector Core を 0.7.0 から 0.8.0 に更新し、まだ AI につながっていない人に、ダッシュボードとプラグイン一覧で接続を促すお知らせを出し、「今は接続しない」で消せる機能を追加
+* [ 仕様変更 ] AI Connector Core を 0.7.0 から 0.8.0 に更新し、接続画面の並び順を ChatGPT のアプリ・Claude のアプリが先になるよう変更し、両方にアドレスの欄を追加、手順に小見出し「接続方法」を追加
 * [ その他 ] 同梱しているサードパーティライブラリのクレジットを readme.txt に追記
 
 = 0.8.0 =
