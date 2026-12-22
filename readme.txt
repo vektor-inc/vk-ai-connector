@@ -4,7 +4,7 @@ Tags: ai, connector
 Requires at least: 6.9
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 0.9.0
+Stable tag: 0.9.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,6 +27,9 @@ This plugin bundles the following third-party libraries.
 * Composer autoloader - https://github.com/composer/composer - Copyright (c) Nils Adermann, Jordi Boggiano - MIT License
 
 == Changelog ==
+
+= 0.9.1 =
+* [ 仕様変更 ] AI Connector Core を 0.8.0 から 0.8.1 に更新し、接続画面の ChatGPT・Claude の見出しと診断の案内をウェブ版・アプリ共通と分かる表記に変更
 
 = 0.9.0 =
 * [ 機能追加 ] AI Connector Core を 0.7.0 から 0.8.0 に更新し、まだ AI につながっていない人に、ダッシュボードとプラグイン一覧で接続を促すお知らせを出し、「今は接続しない」で消せる機能を追加
