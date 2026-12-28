@@ -4,7 +4,7 @@ Tags: ai, connector
 Requires at least: 6.9
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 0.9.1
+Stable tag: 0.10.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -28,6 +28,7 @@ This plugin bundles the following third-party libraries.
 
 == Changelog ==
 
+= 0.10.0 =
 * [ 機能追加 ] AI Connector Core を 0.8.1 から 0.11.0 に更新し、AI がウィジェットエリアの確認・編集と、パターンの一覧・読み取り・書き換えをできる機能を追加
 * [ 機能追加 ] AI Connector Core を 0.8.1 から 0.11.0 に更新し、AI がサイト内の画像を検索できる機能と、AI が生成した画像に印を付けてメディア画面で絞り込める機能を追加
 * [ 機能追加 ] AI Connector Core を 0.8.1 から 0.11.0 に更新し、接続ごとにメモを付ける機能と、ログイン情報が届かないサイトで対処方法を案内する警告を追加
