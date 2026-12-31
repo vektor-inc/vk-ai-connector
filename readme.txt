@@ -4,7 +4,7 @@ Tags: ai, connector
 Requires at least: 6.9
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 0.10.1
+Stable tag: 0.10.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,6 +27,9 @@ This plugin bundles the following third-party libraries.
 * Composer autoloader - https://github.com/composer/composer - Copyright (c) Nils Adermann, Jordi Boggiano - MIT License
 
 == Changelog ==
+
+= 0.10.2 =
+* [ 仕様変更 ] AI Connector Core を 0.11.1 から 0.11.2 に更新し、AI をつないでいないユーザーのプロフィールとユーザー編集画面には「AI との接続」と「AI に任せる操作」の欄を表示しないように変更
 
 = 0.10.1 =
 * [ 仕様変更 ] AI Connector Core を 0.11.0 から 0.11.1 に更新し、AI をつなぐ許可画面の説明を見出しと箇条書きに分けて表示するように変更
